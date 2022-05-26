@@ -1,0 +1,1470 @@
+﻿Log file open, 05/23/22 20:10:25
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: Yourodds27
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 23 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 0.647876
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -8:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin XGEController
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin CLionSourceCodeAccess
+LogPluginManager: Mounting plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting plugin GitSourceControl
+LogPluginManager: Mounting plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting plugin NullSourceCodeAccess
+LogPluginManager: Mounting plugin PerforceSourceControl
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin PixWinPlugin
+LogPluginManager: Mounting plugin PlasticSourceControl
+LogPluginManager: Mounting plugin PropertyAccessNode
+LogPluginManager: Mounting plugin RiderSourceCodeAccess
+LogPluginManager: Mounting plugin SubversionSourceControl
+LogPluginManager: Mounting plugin TextureFormatOodle
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin CryptoKeys
+LogPluginManager: Mounting plugin CurveEditorTools
+LogPluginManager: Mounting plugin DataValidation
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GameplayTagsEditor
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin MacGraphicsSwitching
+LogPluginManager: Mounting plugin MaterialAnalyzer
+LogPluginManager: Mounting plugin PluginBrowser
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin ProxyLODPlugin
+LogPluginManager: Mounting plugin SkeletalReduction
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin LuminPlatformFeatures
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin MagicLeapMedia
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin AndroidMedia
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin MediaPlayerEditor
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidMoviePlayer
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting plugin AppleMoviePlayer
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GoogleCloudMessaging
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin PostSplashScreen
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin ResonanceAudio
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting plugin OnlineSubsystemIOS
+LogPluginManager: Mounting plugin OculusOpenXR
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogInit: Build: ++UE4+Release-4.27-CL-18319896
+LogInit: Engine Version: 4.27.2-18319896+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-17155196+++UE4+Release-4.27
+LogInit: Net CL: 17155196
+LogInit: OS: Windows 10 (Release 2009) (), CPU: AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx  , GPU: AMD Radeon(TM) RX Vega 10 Graphics
+LogInit: Compiled (64-bit): Nov 30 2021 07:12:08
+LogInit: Compiled with Visual C++: 19.24.28315.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line: 
+LogInit: Base Directory: D:/Program Files/UE_4.27/Engine/Binaries/Win64/
+LogInit: Allocator: TBB
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 29
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 14
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 47
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 1
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.VSync:0]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Engine.ini]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.Mobile.DisableVertexFog:1]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxMobileCascades:2]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.MobileMSAA:4]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.Mobile.AllowDitheredLODTransition:0]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.Mobile.AllowSoftwareOcclusion:0]]
+[2022.05.24-03.10.27:306][  0]LogConfig: Setting CVar [[r.Mobile.VirtualTextures:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.DiscardUnusedQuality:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.AllowOcclusionQueries:1]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.MinScreenRadiusForLights:0.030000]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.MinScreenRadiusForDepthPrepass:0.030000]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.MinScreenRadiusForCSMDepth:0.010000]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.PrecomputedVisibilityWarning:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.TextureStreaming:1]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[Compat.UseDXT5NormalMaps:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.VirtualTextures:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.VirtualTexturedLightmaps:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.VT.TileSize:128]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.VT.TileBorderSize:4]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.vt.FeedbackFactor:16]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.VT.EnableCompressZlib:1]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.VT.EnableCompressCrunch:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.ClearCoatNormal:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.ReflectionCaptureResolution:128]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.Mobile.ReflectionCaptureCompression:0]]
+[2022.05.24-03.10.27:307][  0]LogConfig: Setting CVar [[r.ReflectionEnvironmentLightmapMixBasedOnRoughness:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.ForwardShading:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.VertexFoggingForOpaque:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.AllowStaticLighting:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.NormalMapsForStaticLighting:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.GenerateMeshDistanceFields:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DistanceFieldBuild.EightBit:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.GenerateLandscapeGIData:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DistanceFieldBuild.Compress:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.TessellationAdaptivePixelsPerTriangle:48.000000]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.SeparateTranslucency:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.TranslucentSortPolicy:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.CustomDepth:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.CustomDepthTemporalAAJitter:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.PostProcessing.PropagateAlpha:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DefaultFeature.Bloom:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DefaultFeature.AmbientOcclusion:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DefaultFeature.AmbientOcclusionStaticFraction:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DefaultFeature.AutoExposure:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DefaultFeature.AutoExposure.Method:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DefaultFeature.AutoExposure.Bias:1.000000]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DefaultFeature.AutoExposure.ExtendDefaultLuminanceRange:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.UsePreExposure:1]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.EyeAdaptation.EditorOnly:0]]
+[2022.05.24-03.10.27:308][  0]LogConfig: Setting CVar [[r.DefaultFeature.MotionBlur:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.DefaultFeature.LensFlare:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.TemporalAA.Upsampling:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.SSGI.Enable:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.DefaultFeature.AntiAliasing:3]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.DefaultFeature.LightUnits:1]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.DefaultBackBufferPixelFormat:4]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.Shadow.UnbuiltPreviewInGame:1]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.StencilForLODDither:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.EarlyZPass:3]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.EarlyZPassOnlyMaterialMasking:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.DBuffer:1]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.ClearSceneMethod:1]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.BasePassOutputsVelocity:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.VertexDeformationOutputsVelocity:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.SelectiveBasePassOutputs:0]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[fx.GPUSimulationTextureSizeX:1024]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[fx.GPUSimulationTextureSizeY:1024]]
+[2022.05.24-03.10.27:309][  0]LogConfig: Setting CVar [[r.AllowGlobalClipPlane:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.GBufferFormat:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.MorphTarget.Mode:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[vr.InstancedStereo:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.MobileHDR:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[vr.MobileMultiView:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.Mobile.UseHWsRGBEncoding:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[vr.RoundRobinOcclusion:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[vr.ODSCapture:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.MeshStreaming:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.WireframeCullThreshold:5.000000]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.RayTracing:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.RayTracing.UseTextureLod:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SupportStationarySkylight:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SupportLowQualityLightmaps:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SupportPointLightWholeSceneShadows:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SupportAtmosphericFog:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SupportSkyAtmosphere:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SupportSkyAtmosphereAffectsHeightFog:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SkinCache.CompileShaders:0]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SkinCache.DefaultBehavior:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.SkinCache.SceneMemoryLimitInMB:128.000000]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.Mobile.EnableStaticAndCSMShadowReceivers:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.Mobile.EnableMovableLightCSMShaderCulling:1]]
+[2022.05.24-03.10.27:310][  0]LogConfig: Setting CVar [[r.Mobile.AllowDistanceFieldShadows:1]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.Mobile.AllowMovableDirectionalLights:1]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.MobileNumDynamicPointLights:4]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.MobileDynamicPointLightsUseStaticBranch:1]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.Mobile.EnableMovableSpotlights:0]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.Mobile.EnableMovableSpotlightsShadow:0]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.GPUSkin.Support16BitBoneIndex:0]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.GPUSkin.Limit2BoneInfluences:0]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.SupportDepthOnlyIndexBuffers:1]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.SupportReversedIndexBuffers:1]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.LightPropagationVolume:0]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.Mobile.AmbientOcclusion:0]]
+[2022.05.24-03.10.27:311][  0]LogConfig: Setting CVar [[r.GPUSkin.UnlimitedBoneInfluences:0]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[r.GPUSkin.UnlimitedBoneInfluencesThreshold:8]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[r.Mobile.PlanarReflectionMode:0]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[r.Mobile.SupportGPUScene:1]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Engine.ini]
+[2022.05.24-03.10.27:312][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Engine.ini]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2022.05.24-03.10.27:312][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Engine.ini]
+[2022.05.24-03.10.27:312][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2022.05.24-03.10.27:313][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Engine.ini]
+[2022.05.24-03.10.27:313][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Engine.ini]
+[2022.05.24-03.10.27:331][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2022.05.24-03.10.27:331][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2022.05.24-03.10.27:332][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2022.05.24-03.10.27:333][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2022.05.24-03.10.27:334][  0]LogInit: Selected Device Profile: [Windows]
+[2022.05.24-03.10.27:334][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2022.05.24-03.10.27:334][  0]LogHAL: Display: Platform has ~ 14 GB [14941962240 / 17179869184 / 14], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2022.05.24-03.10.27:334][  0]LogInit: Going up to parent DeviceProfile []
+[2022.05.24-03.10.27:334][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2022.05.24-03.10.27:334][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2022.05.24-03.10.27:335][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2022.05.24-03.10.27:336][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2022.05.24-03.10.27:337][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:338][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2022.05.24-03.10.27:338][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2022.05.24-03.10.27:338][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Scalability.ini]
+[2022.05.24-03.10.27:338][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2022.05.24-03.10.27:338][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2022.05.24-03.10.27:338][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2022.05.24-03.10.27:338][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2022.05.24-03.10.27:340][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2022.05.24-03.10.27:340][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2022.05.24-03.10.27:340][  0]LogConfig: Setting CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2022.05.24-03.10.27:340][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Engine.ini]
+[2022.05.24-03.10.27:340][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Config/Windows/Editor.ini]
+[2022.05.24-03.10.27:341][  0]LogInit: Computer: MYMISPC
+[2022.05.24-03.10.27:341][  0]LogInit: User: steph
+[2022.05.24-03.10.27:341][  0]LogInit: CPU Page size=4096, Cores=4
+[2022.05.24-03.10.27:341][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2022.05.24-03.10.27:341][  0]LogMemory: Memory total: Physical=13.9GB (14GB approx)
+[2022.05.24-03.10.27:341][  0]LogMemory: Platform Memory Stats for Windows
+[2022.05.24-03.10.27:341][  0]LogMemory: Process Physical Memory: 141.53 MB used, 141.53 MB peak
+[2022.05.24-03.10.27:341][  0]LogMemory: Process Virtual Memory: 126.05 MB used, 126.05 MB peak
+[2022.05.24-03.10.27:341][  0]LogMemory: Physical Memory: 7030.92 MB used,  7218.84 MB free, 14249.77 MB total
+[2022.05.24-03.10.27:341][  0]LogMemory: Virtual Memory: 134195944.00 MB used,  21784.48 MB free, 134217728.00 MB total
+[2022.05.24-03.10.27:359][  0]LogWindows: WindowsPlatformFeatures enabled
+[2022.05.24-03.10.27:438][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2022.05.24-03.10.27:441][  0]LogInit: Using OS detected language (en-US).
+[2022.05.24-03.10.27:441][  0]LogInit: Using OS detected locale (en-US).
+[2022.05.24-03.10.27:450][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so the 'en' localization will be used.
+[2022.05.24-03.10.28:023][  0]LogInit: Setting process to per monitor DPI aware
+[2022.05.24-03.10.28:056][  0]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2022.05.24-03.10.28:099][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2022.05.24-03.10.28:099][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2022.05.24-03.10.28:836][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2022.05.24-03.10.28:847][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2022.05.24-03.10.28:847][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2022.05.24-03.10.28:848][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2022.05.24-03.10.28:848][  0]LogD3D11RHI: D3D11 adapters:
+[2022.05.24-03.10.29:021][  0]LogD3D11RHI:    0. 'AMD Radeon(TM) RX Vega 10 Graphics' (Feature Level 11_0)
+[2022.05.24-03.10.29:021][  0]LogD3D11RHI:       2033/0/7124 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x1002
+[2022.05.24-03.10.29:027][  0]LogD3D11RHI:    1. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2022.05.24-03.10.29:027][  0]LogD3D11RHI:       0/0/7124 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2022.05.24-03.10.29:027][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2022.05.24-03.10.29:027][  0]LogD3D11RHI:     Description : AMD Radeon(TM) RX Vega 10 Graphics
+[2022.05.24-03.10.29:027][  0]LogD3D11RHI:     VendorId    : 1002
+[2022.05.24-03.10.29:027][  0]LogD3D11RHI:     DeviceId    : 15d8
+[2022.05.24-03.10.29:027][  0]LogD3D11RHI:     SubSysId    : 8615103c
+[2022.05.24-03.10.29:028][  0]LogD3D11RHI:     Revision    : 00c1
+[2022.05.24-03.10.29:028][  0]LogD3D11RHI:     DedicatedVideoMemory : 2132762624 bytes
+[2022.05.24-03.10.29:028][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2022.05.24-03.10.29:028][  0]LogD3D11RHI:     SharedSystemMemory : 7470981120 bytes
+[2022.05.24-03.10.29:028][  0]LogD3D11RHI:     AdapterLuid : 0 70374
+[2022.05.24-03.10.29:046][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2022.05.24-03.10.29:046][  0]LogD3D11RHI:     GPU DeviceId: 0x15d8 (for the marketing name, search the web for "GPU Device Id")
+[2022.05.24-03.10.29:046][  0]LogWindows: EnumDisplayDevices:
+[2022.05.24-03.10.29:046][  0]LogWindows:    0. 'AMD Radeon(TM) RX Vega 10 Graphics' (P:1 D:1)
+[2022.05.24-03.10.29:047][  0]LogWindows:    1. 'AMD Radeon(TM) RX Vega 10 Graphics' (P:0 D:0)
+[2022.05.24-03.10.29:048][  0]LogWindows:    2. 'AMD Radeon(TM) RX Vega 10 Graphics' (P:0 D:0)
+[2022.05.24-03.10.29:048][  0]LogWindows: DebugString: FoundDriverCount:3 
+[2022.05.24-03.10.29:048][  0]LogD3D11RHI:     Adapter Name: AMD Radeon(TM) RX Vega 10 Graphics
+[2022.05.24-03.10.29:048][  0]LogD3D11RHI:   Driver Version: Adrenalin 2020 22.2.1 (internal:30.0.14023.7007, unified:30.0.14023.7007)
+[2022.05.24-03.10.29:049][  0]LogD3D11RHI:      Driver Date: 1-25-2022
+[2022.05.24-03.10.29:049][  0]LogRHI: Texture pool is 5911 MB (70% of 8444 MB)
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI: Creating D3DDevice with AMD AGS, using adapter:
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     Description : AMD Radeon(TM) RX Vega 10 Graphics
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     VendorId    : 1002
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     DeviceId    : 15d8
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     SubSysId    : 8615103c
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     Revision    : 00c1
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     DedicatedVideoMemory : 2132762624 bytes
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     SharedSystemMemory : 7470981120 bytes
+[2022.05.24-03.10.29:084][  0]LogD3D11RHI:     AdapterLuid : 0 70374
+[2022.05.24-03.10.29:189][  0]LogD3D11RHI: Created device via AGS, feature level 11_0, supported extensions 1fffffbf.
+[2022.05.24-03.10.29:189][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2022.05.24-03.10.29:189][  0]LogD3D11RHI: Async texture creation enabled
+[2022.05.24-03.10.29:189][  0]LogD3D11RHI: Array index from any shader is supported
+[2022.05.24-03.10.29:212][  0]LogD3D11RHI: GPU Timing Frequency: 25.000000 (Debug: 2 1)
+[2022.05.24-03.10.30:122][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AllDesktop'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2022.05.24-03.10.30:201][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2022.05.24-03.10.30:279][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2022.05.24-03.10.30:279][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2022.05.24-03.10.30:320][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2022.05.24-03.10.30:339][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxNoEditor'
+[2022.05.24-03.10.30:353][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2022.05.24-03.10.30:364][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2022.05.24-03.10.30:408][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64NoEditor'
+[2022.05.24-03.10.30:428][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Client'
+[2022.05.24-03.10.30:443][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Server'
+[2022.05.24-03.10.30:536][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Lumin'
+[2022.05.24-03.10.30:536][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LuminClient'
+[2022.05.24-03.10.30:572][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacNoEditor'
+[2022.05.24-03.10.30:588][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+[2022.05.24-03.10.30:603][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+[2022.05.24-03.10.30:623][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+[2022.05.24-03.10.30:668][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2022.05.24-03.10.30:668][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2022.05.24-03.10.30:711][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsNoEditor'
+[2022.05.24-03.10.30:728][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2022.05.24-03.10.30:748][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2022.05.24-03.10.30:765][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2022.05.24-03.10.30:765][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2022.05.24-03.10.30:789][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2022.05.24-03.10.30:903][  0]LogTextureFormatOodle: Display: Oodle Texture 2.9.0 init RDO Off
+[2022.05.24-03.10.31:029][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2022.05.24-03.10.31:029][  0]LogShaderCompilers: Guid format shader working directory is -32 characters bigger than the processId version (../../../../../steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Intermediate/Shaders/WorkingDirectory/10024/).
+[2022.05.24-03.10.31:030][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/steph/AppData/Local/Temp/UnrealShaderWorkingDir/F71F68A04A5A2C939F59388ECC25163D/'.
+[2022.05.24-03.10.31:031][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2022.05.24-03.10.31:031][  0]LogShaderCompilers: Cannot use XGE Shader Compiler as Incredibuild is not installed on this machine.
+[2022.05.24-03.10.31:031][  0]LogShaderCompilers: Display: Using Local Shader Compiler.
+[2022.05.24-03.10.33:553][  0]LogDerivedDataCache: Display: Max Cache Size: 512 MB
+[2022.05.24-03.10.33:737][  0]LogDerivedDataCache: Loaded boot cache 0.18s 122MB C:/Users/steph/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2022.05.24-03.10.33:737][  0]LogDerivedDataCache: Display: Loaded Boot cache: C:/Users/steph/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc
+[2022.05.24-03.10.33:737][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../../steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2022.05.24-03.10.33:738][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2022.05.24-03.10.33:738][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../../steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2022.05.24-03.10.33:738][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2022.05.24-03.10.33:794][  0]LogDerivedDataCache: Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2022.05.24-03.10.33:794][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2022.05.24-03.10.33:794][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchical cache Hierarchy.
+[2022.05.24-03.10.33:828][  0]LogDerivedDataCache: Speed tests for C:/Users/steph/AppData/Local/UnrealEngine/Common/DerivedDataCache took 0.03 seconds
+[2022.05.24-03.10.33:828][  0]LogDerivedDataCache: Display: Performance to C:/Users/steph/AppData/Local/UnrealEngine/Common/DerivedDataCache: Latency=0.06ms. RandomReadSpeed=76.75MBs, RandomWriteSpeed=45.27MBs. Assigned SpeedClass 'Local'
+[2022.05.24-03.10.33:830][  0]LogDerivedDataCache: Using Local data cache path C:/Users/steph/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2022.05.24-03.10.33:830][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2022.05.24-03.10.33:830][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchical cache Hierarchy.
+[2022.05.24-03.10.33:990][  0]LogSlate: Using FreeType 2.10.0
+[2022.05.24-03.10.33:992][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2022.05.24-03.10.33:992][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2022.05.24-03.10.34:067][  0]LogAssetRegistry: FAssetRegistry took 0.0116 seconds to start up
+[2022.05.24-03.10.34:914][  0]LogInit: Selected Device Profile: [Windows]
+[2022.05.24-03.10.34:914][  0]LogInit: Active device profile: [000001D224DA1100][000001D2215C7840 49] Windows
+[2022.05.24-03.10.34:914][  0]LogInit: Profiles: [000001D224DA1100][000001D2215C7840 49] Windows, [000001D224D46C00][000001D2215CF9C0 49] WindowsNoEditor, [000001D224DA2200][000001D223405B40 49] WindowsServer, [000001D224D45E00][000001D223408140 49] WindowsClient, [000001D224DA1700][000001D2247DA2C0 49] IOS, [000001D224D46E00][000001D2213B4440 49] iPadAir, [000001D224DA3C00][000001D225B345C0 49] iPadAir2, [000001D2260C5400][000001D226D58880 49] IPadPro, [000001D2260C5500][000001D225B388C0 49] iPadAir3, [000001D224D47F00][000001D226D68A40 49] iPadAir4, [000001D2260C6300][000001D226E90BC0 49] iPadMini2, [000001D224D47600][000001D226E94D40 49] iPadMini3, [000001D2260C6F00][000001D226E98EC0 49] iPadMini4, [000001D224D46300][000001D226EA1040 49] iPadMini5, [000001D2260D5000][000001D226EA5280 49] iPhone6, [000001D2260D5100][000001D2215CB2C0 49] iPodTouch6, [000001D224DA3900][000001D226EAD500 49] iPhone7, [000001D224DA2900][000001D226EA9540 49] iPodTouch7, [000001D2260C5000][000001D226EB56C0 49] iPhone5S, [000001D224DA2F00][000001D221345840 49] iPhone6Plus, [000001D2260C7600][000001D2213499C0 49] iPhone6S, [000001D224DA0C00][000001D22134DB40 49] iPhone6SPlus, [000001D224DA1D00][000001D22136C140 49] iPhone7Plus, [000001D2260D4800][000001D2213702C0 49] iPhoneSE, [000001D224DA0400][000001D221374440 49] iPhone8, [000001D2260D4900][000001D2213785C0 49] iPhone8Plus, [000001D2260D6E00][000001D22137C740 49] iPhoneX, [000001D2260C5D00][000001D2271188C0 49] iPhoneXS, [000001D2260D6700][000001D22711CA40 49] iPhoneXSMax, [000001D2260C5C00][000001D221380BC0 49] iPhoneXR, [000001D2260D6800][000001D221384D40 49] iPhone11, [000001D2260C4F00][000001D227114EC0 49] iPhone11Pro, [000001D2260D4B00][000001D224691040 49] iPhone11ProMax, [000001D2260C4D00][000001D2213951C0 49] iPhoneSE2, [000001D2260D4E00][000001D221399340 49] iPhone12Mini, [000001D224DA3800][000001D226EB1480 49] iPhone12, [000001D2260D7000][000001D22139D5C0 49] iPhone12Pro, [000001D224DA3700][000001D2213A1700 49] iPhone12ProMax, [000001D2260D5E00][000001D22340D880 49] iPadPro105, [000001D224DA1300][000001D22468DA00 49] iPadPro129, [000001D2260D7E00][000001D226E9DB80 49] iPadPro97, [000001D224DA1C00][000001D2213A4180 49] iPadPro2_129, [000001D2260D6000][000001D2213A8300 49] iPad5, [000001D224DA2300][000001D2213AC480 49] iPad6, [000001D2260D7B00][000001D2213B0600 49] iPad7, [000001D224DA1E00][000001D221544780 49] iPad8, [000001D2260D4A00][000001D221548900 49] iPadPro11, [000001D224DA2600][000001D22154CA80 49] iPadPro2_11, [000001D2260D4F00][000001D221550C00 49] iPadPro3_129, [000001D224DA2800][000001D221554D80 49] iPadPro4_129, [000001D2260D7C00][000001D221558F00 49] AppleTV, [000001D224DA1A00][000001D22155D080 49] AppleTV4K, [000001D2260D6600][000001D221561200 49] TVOS, [000001D224DA2100][000001D221565380 49] Mac, [000001D2260D6F00][000001D221569500 49] MacClient, [000001D224DA2A00][000001D2213DD640 49] MacNoEditor, [000001D2260D6C00][000001D22339B780 49] MacServer, [000001D224DA3000][000001D22339F8C0 49] Linux, [000001D2260D4400][000001D2233A7A40 49] LinuxAArch64, [000001D224DA0700][000001D2233ABBC0 49] LinuxNoEditor, [000001D2260D7700][000001D2233AE1C0 49] LinuxAArch64NoEditor, [000001D224DA3B00][000001D2233B2340 49] LinuxClient, [000001D2260D7400][000001D2233B64C0 49] LinuxAArch64Client, [000001D224DA3E00][000001D2233BA640 49] LinuxServer, [000001D2260D4700][000001D2233BE7C0 49] LinuxAArch64Server, [000001D224DA1F00][000001D2233C2940 49] Android, [000001D2260D6A00][000001D2233C6AC0 49] Android_Low, [000001D224DA2D00][000001D2233CAC40 49] Android_Mid, [000001D2260D5F00][000001D2233CEDC0 49] Android_High, [000001D224DA2B00][000001D225AE2F40 49] Android_Default, [000001D2260D4100][000001D225AE70C0 49] Android_Adreno4xx, [000001D224DA0500][000001D225AEB240 49] Android_Adreno5xx_Low, [000001D2260D5400][000001D225AEF3C0 49] Android_Adreno5xx, [000001D224DA3400][000001D225AF3540 49] Android_Adreno6xx, [000001D2260D6300][000001D225AF76C0 49] Android_Adreno6xx_Vulkan, [000001D224DA3D00][000001D2233A3800 49] Android_Mali_T6xx, [000001D2260D4200][000001D225AFB940 49] Android_Mali_T7xx, [000001D224DA3600][000001D225AFFA80 49] Android_Mali_T8xx, [000001D2260D7200][000001D225B03BC0 49] Android_Mali_G71, [000001D2260C7100][000001D225B0A1C0 49] Android_Mali_G72, [000001D224D47400][000001D225B0E340 49] Android_Mali_G72_Vulkan, [000001D2260C6B00][000001D225B124C0 49] Android_Mali_G76, [000001D224D44500][000001D225B16640 49] Android_Mali_G76_Vulkan, [000001D2260C4C00][000001D225B1A7C0 49] Android_Mali_G77, [000001D224D44600][000001D225B1E940 49] Android_Mali_G77_Vulkan, [000001D2260C6400][000001D225B22AC0 49] Android_Mali_G78, [000001D224D44D00][000001D2259CCC40 49] Android_Mali_G78_Vulkan, [000001D2260C7D00][000001D2259D0DC0 49] Android_Mali_G710, [000001D224D47000][000001D2259D4F40 49] Android_Mali_G710_Vulkan, [000001D2260C6A00][000001D2259D90C0 49] Android_Vulkan_SM5, [000001D224D45F00][000001D2259DD240 49] Android_PowerVR_G6xxx, [000001D2260C4500][000001D2259E13C0 49] Android_PowerVR_GT7xxx, [000001D224D44200][000001D2259E5540 49] Android_PowerVR_GE8xxx, [000001D2260C7B00][000001D2259E96C0 49] Android_PowerVR_GM9xxx, [000001D224D46600][000001D2259ED840 49] Android_PowerVR_GM9xxx_Vulkan, [000001D2260C5F00][000001D225B07980 49] Android_TegraK1, [000001D224D44A00][000001D2259F1AC0 49] Android_Unknown_Vulkan, [000001D2260C7900][000001D2259F5C00 49] Lumin, [000001D224D45100][000001D2259F81C0 49] Lumin_Desktop, [000001D2260C6000][000001D225A00340 49] HoloLens, 
+[2022.05.24-03.10.35:341][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2022.05.24-03.10.35:341][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2022.05.24-03.10.35:341][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2022.05.24-03.10.35:341][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2022.05.24-03.10.35:341][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2022.05.24-03.10.35:389][  0]LogNetVersion: Yourodds27 1.0.0, NetCL: 17155196, EngineNetVer: 17, GameNetVer: 0 (Checksum: 1814069641)
+[2022.05.24-03.10.36:701][  0]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/MapTemplates/Sky/DaylightAmbientCubemap.DaylightAmbientCubemap', its maximum texture size has been explicitly set to 512.
+[2022.05.24-03.10.36:857][  0]LogUObjectArray: 17011 objects as part of root set at end of initial load.
+[2022.05.24-03.10.36:857][  0]LogUObjectAllocator: 4257152 out of 0 bytes used by permanent object pool.
+[2022.05.24-03.10.36:857][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2022.05.24-03.10.37:817][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: 4D4C2D424C4CB16B4356F6958F3DC065 | Instance: 6381444C4393B527606976AC1EDADD69 (MYMISPC-10024).
+[2022.05.24-03.10.37:938][  0]LogPython: Using Python 3.7.7
+[2022.05.24-03.10.40:164][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2022.05.24-03.10.40:177][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2022.05.24-03.10.40:716][  0]SourceControl: Source control is disabled
+[2022.05.24-03.10.40:716][  0]SourceControl: Source control is disabled
+[2022.05.24-03.10.40:731][  0]SourceControl: Source control is disabled
+[2022.05.24-03.10.40:758][  0]SourceControl: Source control is disabled
+[2022.05.24-03.10.40:783][  0]SourceControl: Source control is disabled
+[2022.05.24-03.10.40:806][  0]LogUProjectInfo: Found projects:
+[2022.05.24-03.10.41:553][  0]LogOpenImageDenoise: OIDN starting up
+[2022.05.24-03.10.41:702][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2022.05.24-03.10.41:787][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2022.05.24-03.10.41:787][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2022.05.24-03.10.42:266][  0]LogCollectionManager: Loaded 0 collections in 0.003235 seconds
+[2022.05.24-03.10.42:489][  0]LogFileCache: Scanning file cache for directory 'D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Saved/Collections/' took 0.00s
+[2022.05.24-03.10.42:489][  0]LogFileCache: Scanning file cache for directory 'D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Content/Developers/steph/Collections/' took 0.00s
+[2022.05.24-03.10.42:489][  0]LogFileCache: Scanning file cache for directory 'D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Content/Collections/' took 0.00s
+[2022.05.24-03.10.42:489][  0]LogEngine: Initializing Engine...
+[2022.05.24-03.10.42:493][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2022.05.24-03.10.42:493][  0]LogMagicLeap: Warning: VR disabled because ZI is not enabled.  To enable, in the editor, Edit -> Project Settings -> Plugins -> Magic Leap Plugin -> Enable Zero Iteration
+[2022.05.24-03.10.42:496][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.001 s
+[2022.05.24-03.10.42:958][  0]LogInit: Initializing FReadOnlyCVARCache
+[2022.05.24-03.10.42:995][  0]LogAIModule: Creating AISystem for world Untitled
+[2022.05.24-03.10.43:174][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2022.05.24-03.10.43:189][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2022.05.24-03.10.43:192][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2022.05.24-03.10.43:193][  0]LogAudio: Display: Audio Device Manager Initialized
+[2022.05.24-03.10.43:193][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2022.05.24-03.10.43:193][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.05.24-03.10.43:193][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.05.24-03.10.43:193][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.05.24-03.10.43:193][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.05.24-03.10.43:193][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2022.05.24-03.10.43:193][  0]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2022.05.24-03.10.43:193][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2022.05.24-03.10.43:193][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.05.24-03.10.43:194][  0]LogAudio: Display: Audio Spatialization Plugin: Resonance Audio is external send: 1
+[2022.05.24-03.10.43:194][  0]LogAudio: Display: Audio Reverb Plugin: Resonance Audio
+[2022.05.24-03.10.43:194][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.05.24-03.10.43:194][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2022.05.24-03.10.43:222][  0]LogAudioMixer: Display: 0: FrontLeft
+[2022.05.24-03.10.43:222][  0]LogAudioMixer: Display: 1: FrontRight
+[2022.05.24-03.10.43:281][  0]LogAudioMixer: Display: Using Audio Device Altavoz/Auricular (Realtek(R) Audio)
+[2022.05.24-03.10.43:288][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.05.24-03.10.43:302][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.05.24-03.10.43:302][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.05.24-03.10.43:304][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2022.05.24-03.10.43:310][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2022.05.24-03.10.43:310][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2022.05.24-03.10.43:313][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2022.05.24-03.10.43:314][  0]LogInit: FAudioDevice initialized.
+[2022.05.24-03.10.43:314][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2022.05.24-03.10.43:314][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2022.05.24-03.10.43:315][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2022.05.24-03.10.43:846][  0]LogDerivedDataCache: Saved boot cache 0.53s 122MB C:/Users/steph/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2022.05.24-03.10.43:856][  0]LogInit: Texture streaming: Enabled
+[2022.05.24-03.10.43:900][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] APIServer = https://datarouter.ol.epicgames.com/. AppVersion = 4.27.2-18319896+++UE4+Release-4.27
+[2022.05.24-03.10.43:912][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2022.05.24-03.10.43:912][  0]LogEditorSessionSummary: Verbose: Initializing EditorSessionSummaryWriter for editor session tracking
+[2022.05.24-03.10.43:918][  0]LogEditorSessionSummary: EditorSessionSummaryWriter initialized
+[2022.05.24-03.10.44:000][  0]LogInit: Transaction tracking system initialized
+[2022.05.24-03.10.44:071][  0]BlueprintLog: New page: Editor Load
+[2022.05.24-03.10.44:338][  0]LocalizationService: Localization service is disabled
+[2022.05.24-03.10.44:419][  0]TimingProfiler: Initialize
+[2022.05.24-03.10.44:420][  0]TimingProfiler: OnSessionChanged
+[2022.05.24-03.10.44:420][  0]LoadingProfiler: Initialize
+[2022.05.24-03.10.44:420][  0]LoadingProfiler: OnSessionChanged
+[2022.05.24-03.10.44:420][  0]NetworkingProfiler: Initialize
+[2022.05.24-03.10.44:420][  0]NetworkingProfiler: OnSessionChanged
+[2022.05.24-03.10.44:420][  0]MemoryProfiler: Initialize
+[2022.05.24-03.10.44:421][  0]MemoryProfiler: OnSessionChanged
+[2022.05.24-03.10.45:063][  0]LogCook: Display: CookSettings for Memory: MemoryMaxUsedVirtual 0MiB, MemoryMaxUsedPhysical 16384MiB, MemoryMinFreeVirtual 0MiB, MemoryMinFreePhysical 1024MiB
+[2022.05.24-03.10.45:064][  0]LogCook: Display: Mobile HDR setting 0
+[2022.05.24-03.10.45:303][  0]LogFileCache: Scanning file cache for directory 'D:/steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Content/' took 0.03s
+[2022.05.24-03.10.45:806][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2022.05.24-03.10.45:816][  0]SourceControl: Source control is disabled
+[2022.05.24-03.10.45:816][  0]LogUnrealEdMisc: Loading editor; pre map load, took 22.472
+[2022.05.24-03.10.45:817][  0]Cmd: MAP LOAD FILE="../../../../../steph/Documents/VFS/Term 2/Your odds/Development/UE/Yourodds27/Content/VRTemplate/Maps/VRTemplateMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2022.05.24-03.10.45:817][  0]LightingResults: New page: Lighting Build
+[2022.05.24-03.10.45:822][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2022.05.24-03.10.45:822][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.05.24-03.10.45:822][  0]MapCheck: New page: Map Check
+[2022.05.24-03.10.45:822][  0]LightingResults: New page: Lighting Build
+[2022.05.24-03.10.45:836][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.05.24-03.10.45:845][  0]LogUObjectHash: Compacting FUObjectHashTables data took   3.49ms
+[2022.05.24-03.10.48:792][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'VRTemplateMap'.
+[2022.05.24-03.10.48:795][  0]LogAIModule: Creating AISystem for world VRTemplateMap
+[2022.05.24-03.10.48:841][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2022.05.24-03.10.48:890][  0]LogUObjectHash: Compacting FUObjectHashTables data took   2.94ms
+[2022.05.24-03.10.48:891][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2022.05.24-03.10.48:891][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.167ms to complete.
+[2022.05.24-03.10.48:891][  0]LogFileHelpers: Loading map 'VRTemplateMap' took 3.075
+[2022.05.24-03.10.48:895][  0]LogUnrealEdMisc: Total Editor Startup Time, took 25.551
+[2022.05.24-03.10.49:133][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.05.24-03.10.49:156][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.05.24-03.10.49:177][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.05.24-03.10.49:198][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.05.24-03.10.49:242][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy populated in 0.0311 seconds. Added 3809 classes and 916 folders.
+[2022.05.24-03.10.49:249][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'WidgetCarousel' in 0.0009 seconds. Added 0 classes and 0 folders.
+[2022.05.24-03.10.49:254][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2022.05.24-03.10.49:254][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:254][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2022.05.24-03.10.49:254][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/FP_FirstPerson.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:254][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/FP_FirstPerson.upack)
+[2022.05.24-03.10.49:254][  0]LogPakFile: OnPakFileMounted2Time == 0.000147
+[2022.05.24-03.10.49:257][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2022.05.24-03.10.49:257][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:257][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2022.05.24-03.10.49:257][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:257][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack)
+[2022.05.24-03.10.49:258][  0]LogPakFile: OnPakFileMounted2Time == 0.000130
+[2022.05.24-03.10.49:260][  0]LogPakFile: PakFile PrimaryIndexSize=191
+[2022.05.24-03.10.49:260][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:260][  0]LogPakFile: PakFile FullDirectoryIndexSize=160
+[2022.05.24-03.10.49:260][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/MobileStarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:260][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/MobileStarterContent.upack)
+[2022.05.24-03.10.49:260][  0]LogPakFile: OnPakFileMounted2Time == 0.000109
+[2022.05.24-03.10.49:262][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.05.24-03.10.49:262][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:262][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2022.05.24-03.10.49:262][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/StarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:262][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/StarterContent.upack)
+[2022.05.24-03.10.49:262][  0]LogPakFile: OnPakFileMounted2Time == 0.000113
+[2022.05.24-03.10.49:266][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2022.05.24-03.10.49:266][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:266][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2022.05.24-03.10.49:267][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_2DSideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:267][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_2DSideScroller.upack)
+[2022.05.24-03.10.49:267][  0]LogPakFile: OnPakFileMounted2Time == 0.000188
+[2022.05.24-03.10.49:270][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2022.05.24-03.10.49:270][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:270][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2022.05.24-03.10.49:270][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:270][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack)
+[2022.05.24-03.10.49:271][  0]LogPakFile: OnPakFileMounted2Time == 0.000227
+[2022.05.24-03.10.49:274][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2022.05.24-03.10.49:274][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:274][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2022.05.24-03.10.49:274][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_Flying.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:274][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_Flying.upack)
+[2022.05.24-03.10.49:274][  0]LogPakFile: OnPakFileMounted2Time == 0.000143
+[2022.05.24-03.10.49:276][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2022.05.24-03.10.49:277][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:277][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2022.05.24-03.10.49:277][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_FlyingBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:277][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_FlyingBP.upack)
+[2022.05.24-03.10.49:277][  0]LogPakFile: OnPakFileMounted2Time == 0.000162
+[2022.05.24-03.10.49:280][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2022.05.24-03.10.49:280][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:280][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2022.05.24-03.10.49:280][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_HandheldARBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:281][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_HandheldARBP.upack)
+[2022.05.24-03.10.49:281][  0]LogPakFile: OnPakFileMounted2Time == 0.000132
+[2022.05.24-03.10.49:285][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2022.05.24-03.10.49:285][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:285][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2022.05.24-03.10.49:285][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_Puzzle.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:285][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_Puzzle.upack)
+[2022.05.24-03.10.49:285][  0]LogPakFile: OnPakFileMounted2Time == 0.000120
+[2022.05.24-03.10.49:289][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2022.05.24-03.10.49:289][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:289][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2022.05.24-03.10.49:289][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_PuzzleBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:289][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_PuzzleBP.upack)
+[2022.05.24-03.10.49:290][  0]LogPakFile: OnPakFileMounted2Time == 0.000181
+[2022.05.24-03.10.49:293][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2022.05.24-03.10.49:293][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:293][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2022.05.24-03.10.49:293][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_Rolling.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:293][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_Rolling.upack)
+[2022.05.24-03.10.49:293][  0]LogPakFile: OnPakFileMounted2Time == 0.000211
+[2022.05.24-03.10.49:297][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.05.24-03.10.49:297][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:297][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2022.05.24-03.10.49:297][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_RollingBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:297][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_RollingBP.upack)
+[2022.05.24-03.10.49:297][  0]LogPakFile: OnPakFileMounted2Time == 0.000130
+[2022.05.24-03.10.49:300][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2022.05.24-03.10.49:300][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:300][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2022.05.24-03.10.49:300][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_SideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:300][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_SideScroller.upack)
+[2022.05.24-03.10.49:300][  0]LogPakFile: OnPakFileMounted2Time == 0.000141
+[2022.05.24-03.10.49:303][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2022.05.24-03.10.49:303][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:303][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2022.05.24-03.10.49:303][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:303][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack)
+[2022.05.24-03.10.49:303][  0]LogPakFile: OnPakFileMounted2Time == 0.000135
+[2022.05.24-03.10.49:307][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2022.05.24-03.10.49:307][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:307][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2022.05.24-03.10.49:307][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_ThirdPerson.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:307][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_ThirdPerson.upack)
+[2022.05.24-03.10.49:307][  0]LogPakFile: OnPakFileMounted2Time == 0.000141
+[2022.05.24-03.10.49:310][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2022.05.24-03.10.49:310][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:310][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2022.05.24-03.10.49:310][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:310][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack)
+[2022.05.24-03.10.49:310][  0]LogPakFile: OnPakFileMounted2Time == 0.000164
+[2022.05.24-03.10.49:314][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2022.05.24-03.10.49:314][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:314][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2022.05.24-03.10.49:314][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_TopDown.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:314][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_TopDown.upack)
+[2022.05.24-03.10.49:314][  0]LogPakFile: OnPakFileMounted2Time == 0.000166
+[2022.05.24-03.10.49:317][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.05.24-03.10.49:317][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:317][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2022.05.24-03.10.49:317][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_TopDownBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:317][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_TopDownBP.upack)
+[2022.05.24-03.10.49:317][  0]LogPakFile: OnPakFileMounted2Time == 0.000094
+[2022.05.24-03.10.49:319][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.05.24-03.10.49:319][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:319][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2022.05.24-03.10.49:319][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_TwinStick.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:319][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_TwinStick.upack)
+[2022.05.24-03.10.49:319][  0]LogPakFile: OnPakFileMounted2Time == 0.000115
+[2022.05.24-03.10.49:322][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2022.05.24-03.10.49:323][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:323][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2022.05.24-03.10.49:323][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_TwinStickBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:323][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_TwinStickBP.upack)
+[2022.05.24-03.10.49:323][  0]LogPakFile: OnPakFileMounted2Time == 0.000134
+[2022.05.24-03.10.49:326][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2022.05.24-03.10.49:326][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:326][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2022.05.24-03.10.49:326][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_Vehicle.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:326][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_Vehicle.upack)
+[2022.05.24-03.10.49:327][  0]LogPakFile: OnPakFileMounted2Time == 0.000303
+[2022.05.24-03.10.49:329][  0]LogPakFile: PakFile PrimaryIndexSize=186
+[2022.05.24-03.10.49:329][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:329][  0]LogPakFile: PakFile FullDirectoryIndexSize=146
+[2022.05.24-03.10.49:329][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_VehicleAdv.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:329][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_VehicleAdv.upack)
+[2022.05.24-03.10.49:329][  0]LogPakFile: OnPakFileMounted2Time == 0.000097
+[2022.05.24-03.10.49:332][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2022.05.24-03.10.49:332][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:332][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2022.05.24-03.10.49:332][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:332][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack)
+[2022.05.24-03.10.49:332][  0]LogPakFile: OnPakFileMounted2Time == 0.000131
+[2022.05.24-03.10.49:335][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.05.24-03.10.49:335][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:335][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2022.05.24-03.10.49:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_VehicleBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_VehicleBP.upack)
+[2022.05.24-03.10.49:335][  0]LogPakFile: OnPakFileMounted2Time == 0.000102
+[2022.05.24-03.10.49:338][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2022.05.24-03.10.49:338][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.05.24-03.10.49:338][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2022.05.24-03.10.49:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Program Files/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.05.24-03.10.49:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Program Files/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack)
+[2022.05.24-03.10.49:338][  0]LogPakFile: OnPakFileMounted2Time == 0.000129
+[2022.05.24-03.10.49:574][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'AddContentDialog' in 0.0006 seconds. Added 0 classes and 0 folders.
+[2022.05.24-03.10.49:607][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'SceneOutliner' in 0.0007 seconds. Added 2 classes and 0 folders.
+[2022.05.24-03.10.49:977][  0]LogSlate: The tab "MoviePipelineQueue" attempted to spawn in layout 'UnrealEd_Layout_v1.4' but failed for some reason. It will not be displayed.
+[2022.05.24-03.10.50:153][  0]LogSlate: Took 0.000829 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2022.05.24-03.10.50:158][  0]LogSlate: Took 0.000709 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2022.05.24-03.10.50:168][  0]LogSlate: Took 0.000768 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2022.05.24-03.10.50:452][  0]LogRenderer: Reallocating scene render targets to support 1920x1080 Format 10 NumSamples 4 (Frame:1).
+[2022.05.24-03.10.51:424][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'HierarchicalLODOutliner' in 0.0014 seconds. Added 0 classes and 0 folders.
+[2022.05.24-03.10.51:424][  0]LogLoad: (Engine Initialization) Total time: 28.08 seconds
+[2022.05.24-03.10.51:425][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2022.05.24-03.10.51:519][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2022.05.24-03.10.51:673][  1]LogResonanceAudio: Display: Resonance Audio Listener is initialized
+[2022.05.24-03.10.51:880][  2]LogAssetRegistry: Asset discovery search completed in 17.8182 seconds
+[2022.05.24-03.10.51:904][  2]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000006 seconds (updated 0 objects)
+[2022.05.24-03.11.13:590][ 67]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.14:592][ 68]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.15:596][ 69]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.16:099][ 70]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.16:600][ 71]LogD3D11RHI: Timed out while waiting for GPU to catch up. (500 ms)
+[2022.05.24-03.11.17:452][ 71]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.17:452][ 71]LogRendererCore: Warning: Query 'SlateUI' not ready.
+[2022.05.24-03.11.18:288][ 72]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.18:822][ 73]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.20:476][ 74]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.21:325][ 75]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.54:400][174]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.54:903][175]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.11.55:826][176]LogD3D11RHI: Timed out while waiting for GPU to catch up. (0.5 s) (ErrorCode 00000001) (00000000)
+[2022.05.24-03.21.27:562][890]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected.
+[2022.05.24-03.24.33:255][444]LogUObjectHash: Compacting FUObjectHashTables data took   2.22ms
+[2022.05.24-03.24.33:297][444]LogSlate: Window 'Yourodds27 - Unreal Editor' being destroyed
+[2022.05.24-03.24.33:455][445]Cmd: QUIT_EDITOR
+[2022.05.24-03.24.33:455][445]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2022.05.24-03.24.33:465][445]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2022.05.24-03.24.33:469][445]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2022.05.24-03.24.33:469][445]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2022.05.24-03.24.33:469][445]LogAudio: Display: Audio Device unregistered from world 'VRTemplateMap'.
+[2022.05.24-03.24.33:469][445]LogResonanceAudio: Display: Resonance Audio Listener is shutdown
+[2022.05.24-03.24.33:469][445]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.05.24-03.24.33:471][445]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.05.24-03.24.33:479][445]LogAudio: Display: Audio Device Manager Shutdown
+[2022.05.24-03.24.33:485][445]LogExit: Preparing to exit.
+[2022.05.24-03.24.33:694][445]LogUObjectHash: Compacting FUObjectHashTables data took   2.52ms
+[2022.05.24-03.24.33:910][445]LogDemo: Cleaned up 0 splitscreen connections with owner deletion
+[2022.05.24-03.24.33:930][445]LogExit: Editor shut down
+[2022.05.24-03.24.33:931][445]LogExit: Transaction tracking system shut down
+[2022.05.24-03.24.34:296][445]LogExit: Object subsystem successfully closed.
+[2022.05.24-03.24.34:333][445]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.05.24-03.24.34:334][445]LogShaderCompilers: Display: Total job queries 0, among them cache hits 0 (0.00%)
+[2022.05.24-03.24.34:334][445]LogShaderCompilers: Display: Tracking 0 distinct input hashes that result in 0 distinct outputs (0.00%)
+[2022.05.24-03.24.34:334][445]LogShaderCompilers: Display: RAM used: 0.00 MB (0.00 GB) of 716.80 MB (0.70 GB) budget. Usage: 0.00%
+[2022.05.24-03.24.34:334][445]LogShaderCompilers: Display: ================================================
+[2022.05.24-03.24.34:340][445]LogShaderCompilers: Display: Shaders left to compile 0
+[2022.05.24-03.24.34:372][445]LogModuleManager: Shutting down and abandoning module HierarchicalLODOutliner (862)
+[2022.05.24-03.24.34:372][445]LogModuleManager: Shutting down and abandoning module SceneOutliner (860)
+[2022.05.24-03.24.34:372][445]LogModuleManager: Shutting down and abandoning module EnvironmentLightingViewer (858)
+[2022.05.24-03.24.34:372][445]LogModuleManager: Shutting down and abandoning module AddContentDialog (856)
+[2022.05.24-03.24.34:373][445]LogModuleManager: Shutting down and abandoning module WidgetCarousel (855)
+[2022.05.24-03.24.34:373][445]LogModuleManager: Shutting down and abandoning module EditorWidgets (852)
+[2022.05.24-03.24.34:373][445]LogModuleManager: Shutting down and abandoning module StatsViewer (850)
+[2022.05.24-03.24.34:373][445]LogModuleManager: Shutting down and abandoning module PIEPreviewDeviceProfileSelector (848)
+[2022.05.24-03.24.34:373][445]LogModuleManager: Shutting down and abandoning module SequenceRecorderSections (846)
+[2022.05.24-03.24.34:373][445]LogModuleManager: Shutting down and abandoning module AutomationWorker (844)
+[2022.05.24-03.24.34:373][445]LogModuleManager: Shutting down and abandoning module CameraShakePreviewer (842)
+[2022.05.24-03.24.34:373][445]LogModuleManager: Shutting down and abandoning module TakeRecorderSources (840)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module TakeRecorder (839)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module TakeTrackRecorders (836)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module TakesCore (834)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module ResonanceAudioEditor (832)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module OpenXRInput (830)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module GooglePADEditor (828)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module AudioCaptureEditor (826)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module TemplateSequenceEditor (824)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module MatineeToLevelSequence (822)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module LevelSequenceEditor (820)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module ActorSequenceEditor (818)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module WmfMediaFactory (816)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module WmfMediaEditor (814)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module WebMMediaFactory (812)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module WebMMediaEditor (810)
+[2022.05.24-03.24.34:374][445]LogModuleManager: Shutting down and abandoning module WebMMedia (808)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module MediaPlayerEditor (806)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module MediaCompositingEditor (804)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module SequenceRecorder (803)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module OpenExrWrapper (800)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module ImgMediaFactory (798)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module ImgMediaEditor (796)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module AvfMediaFactory (794)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module AvfMediaEditor (792)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module AndroidMediaFactory (790)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module AndroidMediaEditor (788)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module MagicLeapMediaCodecFactory (786)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module MagicLeapMediaFactory (784)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module MagicLeapMediaEditor (782)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module PlanarCut (780)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module CharacterAI (778)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module TextureAlignMode (776)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module BspMode (774)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module GeometryMode (772)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module SmartSnapping (770)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module SessionServices (768)
+[2022.05.24-03.24.34:375][445]LogModuleManager: Shutting down and abandoning module MeshPaint (766)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module VirtualTexturingEditor (764)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module FoliageEdit (762)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module LandscapeEditor (760)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module MeshPaintMode (758)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module SceneDepthPickerMode (756)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module ActorPickerMode (754)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module PlacementMode (752)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module ViewportSnapping (750)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module ViewportInteraction (748)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module ClothPainter (746)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module SkeletalMeshEditor (745)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module LogVisualizer (742)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module IntroTutorials (740)
+[2022.05.24-03.24.34:376][445]LogModuleManager: Shutting down and abandoning module GameProjectGeneration (739)
+[2022.05.24-03.24.34:377][445]LogModuleManager: Shutting down and abandoning module LuminPlatformEditor (736)
+[2022.05.24-03.24.34:377][445]LogModuleManager: Shutting down and abandoning module IOSPlatformEditor (734)
+[2022.05.24-03.24.34:377][445]LogModuleManager: Shutting down and abandoning module AndroidPlatformEditor (732)
+[2022.05.24-03.24.34:377][445]LogModuleManager: Shutting down and abandoning module AndroidDeviceDetection (731)
+[2022.05.24-03.24.34:979][445]LogModuleManager: Shutting down and abandoning module WindowsPlatformEditor (728)
+[2022.05.24-03.24.34:979][445]LogModuleManager: Shutting down and abandoning module LuminRuntimeSettings (726)
+[2022.05.24-03.24.34:979][445]LogModuleManager: Shutting down and abandoning module IOSRuntimeSettings (724)
+[2022.05.24-03.24.34:979][445]LogModuleManager: Shutting down and abandoning module AndroidRuntimeSettings (722)
+[2022.05.24-03.24.34:979][445]LogModuleManager: Shutting down and abandoning module TraceInsights (720)
+[2022.05.24-03.24.34:979][445]MemoryProfiler: Shutdown
+[2022.05.24-03.24.34:980][445]NetworkingProfiler: Shutdown
+[2022.05.24-03.24.34:980][445]LoadingProfiler: Shutdown
+[2022.05.24-03.24.34:980][445]TimingProfiler: Shutdown
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module TraceServices (719)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module EditorInteractiveToolsFramework (716)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module TimeManagementEditor (714)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module InputBindingEditor (712)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module MergeActors (710)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module LocalizationDashboard (708)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module LocalizationService (707)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module HardwareTargeting (704)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module DeviceProfileEditor (702)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module UndoHistory (700)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module XmlParser (698)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module Blutility (696)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module ProjectSettingsViewer (694)
+[2022.05.24-03.24.34:980][445]LogModuleManager: Shutting down and abandoning module ProjectTargetPlatformEditor (693)
+[2022.05.24-03.24.34:981][445]LogModuleManager: Shutting down and abandoning module EditorSettingsViewer (690)
+[2022.05.24-03.24.34:981][445]LogModuleManager: Shutting down and abandoning module InternationalizationSettings (689)
+[2022.05.24-03.24.34:981][445]LogModuleManager: Shutting down and abandoning module SettingsEditor (686)
+[2022.05.24-03.24.34:981][445]LogModuleManager: Shutting down and abandoning module ProjectLauncher (684)
+[2022.05.24-03.24.34:981][445]LogModuleManager: Shutting down and abandoning module SessionFrontend (682)
+[2022.05.24-03.24.34:981][445]LogModuleManager: Shutting down and abandoning module ProfilerClient (680)
+[2022.05.24-03.24.34:981][445]LogModuleManager: Shutting down and abandoning module DeviceManager (678)
+[2022.05.24-03.24.34:981][445]LogModuleManager: Shutting down and abandoning module TargetDeviceServices (677)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module AutomationController (674)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module AutomationWindow (672)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module Layers (670)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module ComponentVisualizers (668)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module DetailCustomizations (666)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module PackagesDialog (664)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module AnimationBlueprintEditor (662)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module Persona (660)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module AdvancedPreviewScene (659)
+[2022.05.24-03.24.35:013][445]LogModuleManager: Shutting down and abandoning module AnimGraph (657)
+[2022.05.24-03.24.35:014][445]LogModuleManager: Shutting down and abandoning module Kismet (654)
+[2022.05.24-03.24.35:017][445]LogModuleManager: Shutting down and abandoning module KismetWidgets (653)
+[2022.05.24-03.24.35:017][445]LogModuleManager: Shutting down and abandoning module GraphEditor (650)
+[2022.05.24-03.24.35:017][445]LogModuleManager: Shutting down and abandoning module StructViewer (648)
+[2022.05.24-03.24.35:017][445]LogModuleManager: Shutting down and abandoning module ClassViewer (646)
+[2022.05.24-03.24.35:017][445]LogModuleManager: Shutting down and abandoning module Toolbox (644)
+[2022.05.24-03.24.35:017][445]LogModuleManager: Shutting down and abandoning module ModuleUI (642)
+[2022.05.24-03.24.35:017][445]LogModuleManager: Shutting down and abandoning module OutputLog (640)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module GammaUI (638)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module Documentation (636)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module LiveCoding (634)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module LevelSequence (632)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module MovieSceneTracks (630)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module MovieScene (628)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module StreamingPauseRendering (626)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module LauncherPlatform (624)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module AnalyticsET (622)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module PortalServices (620)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module PortalRpc (618)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module MessagingRpc (616)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module AudioMixerXAudio2 (614)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module AudioMixerCore (613)
+[2022.05.24-03.24.35:018][445]LogModuleManager: Shutting down and abandoning module AIModule (610)
+[2022.05.24-03.24.35:019][445]LogModuleManager: Shutting down and abandoning module GameplayDebugger (609)
+[2022.05.24-03.24.35:019][445]LogModuleManager: Shutting down and abandoning module AITestSuite (607)
+[2022.05.24-03.24.35:019][445]LogModuleManager: Shutting down and abandoning module NavigationSystem (605)
+[2022.05.24-03.24.35:019][445]LogModuleManager: Shutting down and abandoning module ImageWriteQueue (602)
+[2022.05.24-03.24.35:019][445]LogModuleManager: Shutting down and abandoning module ProfilerService (600)
+[2022.05.24-03.24.35:260][445]LogModuleManager: Shutting down and abandoning module TaskGraph (598)
+[2022.05.24-03.24.35:260][445]LogModuleManager: Shutting down and abandoning module AudioSynesthesiaEditor (596)
+[2022.05.24-03.24.35:260][445]LogModuleManager: Shutting down and abandoning module ContentBrowserFileDataSource (594)
+[2022.05.24-03.24.35:260][445]LogModuleManager: Shutting down and abandoning module ContentBrowserClassDataSource (592)
+[2022.05.24-03.24.35:260][445]LogModuleManager: Shutting down and abandoning module ContentBrowserAssetDataSource (590)
+[2022.05.24-03.24.35:260][445]LogModuleManager: Shutting down and abandoning module CollectionManager (589)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module TakeSequencer (586)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module TakeMovieScene (584)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module ScreenshotTools (582)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module SynthesisEditor (580)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module Synthesis (578)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module ResonanceAudio (576)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponentEditor (574)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponent (572)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module OpenXREditor (570)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module MobilePatchingUtils (568)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module GooglePAD (566)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module EditableMesh (564)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module CustomMeshComponent (562)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module CableComponent (560)
+[2022.05.24-03.24.35:262][445]LogModuleManager: Shutting down and abandoning module AudioCapture (558)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module AudioCaptureRtAudio (557)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module AssetTags (554)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module ArchVisCharacter (552)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module AppleImageUtilsBlueprintSupport (550)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module AppleImageUtils (548)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module AndroidPermission (546)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module ActorLayerUtilitiesEditor (544)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module ActorLayerUtilities (542)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module TemplateSequence (540)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MediaCompositing (538)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module ImgMedia (536)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MagicLeapSharedWorld (534)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MagicLeapLightEstimation (532)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MagicLeapHelperVulkan (530)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MagicLeapHelperOpenGL (528)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MagicLeapAudio (526)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module OpenImageDenoise (524)
+[2022.05.24-03.24.35:263][445]LogOpenImageDenoise: OIDN shutting down
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MotoSynthEditor (522)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MotoSynth (520)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module MeshConversion (518)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module DynamicMesh (516)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module GeometryAlgorithms (514)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module GeometricObjects (512)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module GeometryCollectionTracks (510)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module GeometryCollectionSequencer (509)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module GeometryCollectionEditor (506)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module GeometryCacheTracks (504)
+[2022.05.24-03.24.35:263][445]LogModuleManager: Shutting down and abandoning module GeometryCacheStreamer (502)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module GeometryCacheSequencer (500)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module ChaosSolverEditor (498)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module ChaosNiagara (496)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module FractureEditor (494)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module FieldSystemEngine (493)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module ChaosClothEditor (490)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module BackChannel (488)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module AlembicImporter (486)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module AlembicLibrary (485)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module GeometryCache (484)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module GeometryCacheEd (483)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module AutomationUtilsEditor (478)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module AutomationUtils (476)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module MobileLauncherProfileWizard (474)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module SpeedTreeImporter (472)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module NiagaraEditorWidgets (470)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module PluginBrowser (468)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module MaterialAnalyzer (466)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module CurveEditorTools (464)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module CryptoKeysOpenSSL (462)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module CryptoKeys (460)
+[2022.05.24-03.24.35:264][445]LogModuleManager: Shutting down and abandoning module VariantManagerContentEditor (458)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module DatasmithContentEditor (456)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module VisualStudioSourceCodeAccess (454)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module VisualStudioCodeSourceCodeAccess (452)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module UObjectPlugin (450)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module SubversionSourceControl (448)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module RiderSourceCodeAccess (446)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module PlasticSourceControl (444)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module PluginUtils (442)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module PerforceSourceControl (440)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module GitSourceControl (438)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module SourceControl (437)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module CLionSourceCodeAccess (434)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module AnimationSharingEd (432)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module LiveLinkSequencer (430)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module LiveLinkMovieScene (428)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module LiveLinkGraphNode (426)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module LiveLinkEditor (424)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module LiveLinkComponents (422)
+[2022.05.24-03.24.35:265][445]LogModuleManager: Shutting down and abandoning module LiveLink (420)
+[2022.05.24-03.24.35:950][445]LogModuleManager: Shutting down and abandoning module OodleNetworkHandlerComponent (418)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeEditor (416)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module PaperTiledImporter (414)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module PaperSpriteSheetImporter (412)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module Paper2DEditor (410)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module MeshPaintingToolset (408)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module MeshPaintEditorMode (406)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module GameplayCameras (404)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module SoundFields (402)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module RuntimePhysXCooking (400)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module SignificanceManager (398)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module PropertyAccessEditor (396)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module PhysXVehiclesEditor (394)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module LocationServicesBPLibrary (390)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module AudioSynesthesia (388)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module AudioSynesthesiaCore (386)
+[2022.05.24-03.24.35:951][445]LogModuleManager: Shutting down and abandoning module UdpMessaging (384)
+[2022.05.24-03.24.36:052][445]LogModuleManager: Shutting down and abandoning module TcpMessaging (382)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module ActorSequence (380)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module ImgMediaEngine (378)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapARPin (376)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapHandMeshing (374)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapSecureStorage (372)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapPrivileges (370)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapPlanes (368)
+[2022.05.24-03.24.36:153][445]LogMagicLeapPlanes: Planes tracker already destroyed.
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapImageTracker (366)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapIdentity (364)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapHandTracking (362)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapEyeTracker (360)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapController (358)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapARPinImpl (356)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module MagicLeapAR (354)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module PythonScriptPlugin (352)
+[2022.05.24-03.24.36:153][445]LogModuleManager: Shutting down and abandoning module NiagaraAnimNotifies (350)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module Niagara (348)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module SignalProcessing (347)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module NiagaraEditor (345)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module NiagaraCore (342)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module GameplayTagsEditor (340)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module FacialAnimationEditor (338)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module FacialAnimation (336)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module DataValidation (334)
+[2022.05.24-03.24.36:154][445]LogModuleManager: Shutting down and abandoning module AssetManagerEditor (332)
+[2022.05.24-03.24.36:155][445]LogModuleManager: Shutting down and abandoning module LevelEditor (331)
+[2022.05.24-03.24.36:156][445]LogModuleManager: Shutting down and abandoning module PixelInspectorModule (330)
+[2022.05.24-03.24.36:156][445]LogModuleManager: Shutting down and abandoning module CommonMenuExtensions (328)
+[2022.05.24-03.24.36:157][445]LogModuleManager: Shutting down and abandoning module MainFrame (326)
+[2022.05.24-03.24.36:157][445]LogModuleManager: Shutting down and abandoning module HotReload (325)
+[2022.05.24-03.24.36:158][445]LogModuleManager: Shutting down and abandoning module ToolMenus (321)
+[2022.05.24-03.24.36:158][445]LogModuleManager: Shutting down and abandoning module ContentBrowser (319)
+[2022.05.24-03.24.36:158][445]LogModuleManager: Shutting down and abandoning module ContentBrowserData (318)
+[2022.05.24-03.24.36:158][445]LogModuleManager: Shutting down and abandoning module TreeMap (315)
+[2022.05.24-03.24.36:158][445]LogModuleManager: Shutting down and abandoning module PropertyAccessNode (312)
+[2022.05.24-03.24.36:159][445]LogModuleManager: Shutting down and abandoning module AnimationSharing (310)
+[2022.05.24-03.24.36:159][445]LogModuleManager: Shutting down and abandoning module EnvironmentQueryEditor (308)
+[2022.05.24-03.24.36:159][445]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeRuntime (306)
+[2022.05.24-03.24.36:159][445]LogModuleManager: Shutting down and abandoning module Paper2D (304)
+[2022.05.24-03.24.36:159][445]LogModuleManager: Shutting down and abandoning module WindowsMoviePlayer (302)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module WebMMoviePlayer (300)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module NetworkReplayStreaming (298)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module PacketHandler (296)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module ClothingSystemEditor (294)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module ClothingSystemRuntimeNv (292)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module MediaAssets (290)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module Overlay (288)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module OverlayEditor (287)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module VREditor (284)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module StringTableEditor (282)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module GameplayTasksEditor (280)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module BehaviorTreeEditor (278)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module FunctionalTesting (276)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module CollisionAnalyzer (274)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module WorkspaceMenuStructure (273)
+[2022.05.24-03.24.36:166][445]LogModuleManager: Shutting down and abandoning module UMG (270)
+[2022.05.24-03.24.36:167][445]LogModuleManager: Shutting down and abandoning module UMGEditor (269)
+[2022.05.24-03.24.36:167][445]LogModuleManager: Shutting down and abandoning module MessageLog (267)
+[2022.05.24-03.24.36:167][445]LogModuleManager: Shutting down and abandoning module SlateReflector (262)
+[2022.05.24-03.24.36:167][445]LogModuleManager: Shutting down and abandoning module Slate (260)
+[2022.05.24-03.24.36:167][445]LogModuleManager: Shutting down and abandoning module SlateCore (258)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module LandscapeEditorUtilities (256)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module UnrealEd (254)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module MRMesh (252)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module SourceCodeAccess (250)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module HeadMountedDisplay (248)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module XAudio2 (246)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module Networking (244)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module Core (242)
+[2022.05.24-03.24.36:170][445]LogModuleManager: Shutting down and abandoning module MaterialEditor (240)
+[2022.05.24-03.24.36:171][445]LogModuleManager: Shutting down and abandoning module MovieSceneTools (238)
+[2022.05.24-03.24.36:171][445]LogModuleManager: Shutting down and abandoning module CurveEditor (237)
+[2022.05.24-03.24.36:171][445]LogModuleManager: Shutting down and abandoning module Sequencer (235)
+[2022.05.24-03.24.36:171][445]LogModuleManager: Shutting down and abandoning module EditorStyle (234)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module KismetCompiler (230)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module MeshBuilder (228)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module MeshUtilities (226)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module MeshMergeUtilities (225)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module MeshReductionInterface (224)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module MeshBoneReduction (223)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module SkeletalMeshReduction (221)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module ProxyLODMeshReduction (219)
+[2022.05.24-03.24.36:173][445]LogModuleManager: Shutting down and abandoning module QuadricMeshReduction (217)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module MaterialBaking (213)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module NullInstallBundleManager (208)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module DerivedDataCache (206)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module TargetPlatform (204)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module VulkanShaderFormat (203)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module ShaderFormatVectorVM (201)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module ShaderFormatOpenGL (199)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module ShaderFormatD3D (197)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module MetalShaderFormat (195)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module TextureFormatOodle (193)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module TextureFormatUncompressed (191)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module TextureFormatPVR (189)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module TextureFormatETC2 (187)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module TextureFormatDXT (185)
+[2022.05.24-03.24.36:174][445]LogModuleManager: Shutting down and abandoning module TextureFormatIntelISPCTexComp (183)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module TextureFormatASTC (181)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module ImageWrapper (180)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module AudioFormatOpus (177)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module AudioFormatOgg (175)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module AudioFormatADPCM (173)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module WindowsServerTargetPlatform (171)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module WindowsClientTargetPlatform (169)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module WindowsTargetPlatform (167)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module WindowsNoEditorTargetPlatform (165)
+[2022.05.24-03.24.36:175][445]LogModuleManager: Shutting down and abandoning module TVOSTargetPlatform (163)
+[2022.05.24-03.24.36:176][445]LogModuleManager: Shutting down and abandoning module MacServerTargetPlatform (161)
+[2022.05.24-03.24.36:176][445]LogModuleManager: Shutting down and abandoning module MacClientTargetPlatform (159)
+[2022.05.24-03.24.36:176][445]LogModuleManager: Shutting down and abandoning module MacTargetPlatform (157)
+[2022.05.24-03.24.36:176][445]LogModuleManager: Shutting down and abandoning module MacNoEditorTargetPlatform (155)
+[2022.05.24-03.24.36:176][445]LogModuleManager: Shutting down and abandoning module LuminTargetPlatform (153)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module LinuxAArch64ServerTargetPlatform (151)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module LinuxAArch64ClientTargetPlatform (149)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module LinuxAArch64NoEditorTargetPlatform (147)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module LinuxServerTargetPlatform (145)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module LinuxClientTargetPlatform (143)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module LinuxNoEditorTargetPlatform (141)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module LinuxTargetPlatform (139)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module Messaging (137)
+[2022.05.24-03.24.36:178][445]LogModuleManager: Shutting down and abandoning module IOSTargetPlatform (135)
+[2022.05.24-03.24.36:180][445]LogModuleManager: Shutting down and abandoning module AndroidTargetPlatform (133)
+[2022.05.24-03.24.36:189][445]LogModuleManager: Shutting down and abandoning module AllDesktopTargetPlatform (131)
+[2022.05.24-03.24.36:189][445]LogModuleManager: Shutting down and abandoning module D3D11RHI (128)
+[2022.05.24-03.24.36:189][445]LogModuleManager: Shutting down and abandoning module InputCore (126)
+[2022.05.24-03.24.36:189][445]LogModuleManager: Shutting down and abandoning module Settings (124)
+[2022.05.24-03.24.36:189][445]LogModuleManager: Shutting down and abandoning module DirectoryWatcher (122)
+[2022.05.24-03.24.36:189][445]LogModuleManager: Shutting down and abandoning module PhysXCooking (120)
+[2022.05.24-03.24.36:189][445]LogModuleManager: Shutting down and abandoning module Chaos (118)
+[2022.05.24-03.24.36:190][445]LogModuleManager: Shutting down and abandoning module WindowsPlatformFeatures (116)
+[2022.05.24-03.24.36:190][445]LogModuleManager: Shutting down and abandoning module GameplayMediaEncoder (115)
+[2022.05.24-03.24.36:190][445]LogModuleManager: Shutting down and abandoning module AVEncoder (114)
+[2022.05.24-03.24.36:190][445]LogModuleManager: Shutting down and abandoning module OculusOpenXRHMD (110)
+[2022.05.24-03.24.36:190][445]LogModuleManager: Shutting down and abandoning module OpenXRHandTracking (108)
+[2022.05.24-03.24.36:190][445]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2022.05.24-03.24.36:190][445]LogModuleManager: Shutting down and abandoning module OpenXREyeTracker (106)
+[2022.05.24-03.24.36:190][445]LogModuleManager: Shutting down and abandoning module OpenXRAR (104)
+[2022.05.24-03.24.36:191][445]LogModuleManager: Shutting down and abandoning module AugmentedReality (103)
+[2022.05.24-03.24.36:191][445]LogModuleManager: Shutting down and abandoning module OpenXRHMD (100)
+[2022.05.24-03.24.36:191][445]LogModuleManager: Shutting down and abandoning module ExampleDeviceProfileSelector (98)
+[2022.05.24-03.24.36:191][445]LogModuleManager: Shutting down and abandoning module ChunkDownloader (96)
+[2022.05.24-03.24.36:191][445]LogModuleManager: Shutting down and abandoning module LauncherChunkInstaller (94)
+[2022.05.24-03.24.36:191][445]LogModuleManager: Shutting down and abandoning module OnlineBlueprintSupport (92)
+[2022.05.24-03.24.36:191][445]LogModuleManager: Shutting down and abandoning module OnlineSubsystem (88)
+[2022.05.24-03.24.36:193][445]LogModuleManager: Shutting down and abandoning module XMPP (83)
+[2022.05.24-03.24.36:193][445]LogModuleManager: Shutting down and abandoning module WebSockets (82)
+[2022.05.24-03.24.36:226][445]LogModuleManager: Shutting down and abandoning module HTTP (79)
+[2022.05.24-03.24.36:227][445]LogHttp: Display: Http module shutting down, but needs to wait on 1 outstanding Http requests:
+[2022.05.24-03.24.36:227][445]LogHttp: Display: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B9D591F75-4DFC-9FEB-809D-239C5B9471FA%7D&AppID=UEEditor.Rocket.Release&AppVersion=4.27.2-18319896%2B%2B%2BUE4%2BRelease-4.27&UserID=371d12e94ae761e3e9e0c4aea762494b%7C37187e4b760c490e810c120f59277776%7Ccc8832c4-dbb5-45fe-bbd1-09da3a27e981&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[1] status=Processing
+[2022.05.24-03.24.36:227][445]LogHttp: Display: cleaning up 1 outstanding Http requests.
+[2022.05.24-03.24.36:255][445]LogModuleManager: Shutting down and abandoning module SSL (78)
+[2022.05.24-03.24.36:257][445]LogModuleManager: Shutting down and abandoning module WmfMedia (74)
+[2022.05.24-03.24.36:261][445]LogModuleManager: Shutting down and abandoning module Media (73)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module MediaInfo (72)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module ExrReaderGpu (68)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module MLSDK (66)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module MagicLeap (64)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module ChaosCloth (62)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module NiagaraVertexFactories (60)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module NiagaraShader (58)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module VariantManagerContent (56)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module DatasmithContent (54)
+[2022.05.24-03.24.36:263][445]LogModuleManager: Shutting down and abandoning module PixWinPlugin (52)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module AISupportModule (50)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module DesktopPlatform (48)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module PythonScriptPluginPreload (46)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module PlatformCryptoOpenSSL (44)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module PlatformCryptoTypes (42)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module PlatformCrypto (40)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module OodleDataCompressionFormat (38)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module XGEController (36)
+[2022.05.24-03.24.36:264][445]LogXGEController: Cleaning working directory: C:/Users/steph/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module AnimationModifiers (34)
+[2022.05.24-03.24.36:264][445]LogModuleManager: Shutting down and abandoning module AudioEditor (32)
+[2022.05.24-03.24.36:265][445]LogModuleManager: Shutting down and abandoning module PropertyEditor (31)
+[2022.05.24-03.24.36:265][445]LogModuleManager: Shutting down and abandoning module TextureCompressor (28)
+[2022.05.24-03.24.36:265][445]LogModuleManager: Shutting down and abandoning module RenderCore (26)
+[2022.05.24-03.24.36:265][445]LogModuleManager: Shutting down and abandoning module Landscape (24)
+[2022.05.24-03.24.36:265][445]LogModuleManager: Shutting down and abandoning module SlateRHIRenderer (22)
+[2022.05.24-03.24.36:265][445]LogModuleManager: Shutting down and abandoning module AnimGraphRuntime (20)
+[2022.05.24-03.24.36:265][445]LogModuleManager: Shutting down and abandoning module Renderer (18)
+[2022.05.24-03.24.36:266][445]LogModuleManager: Shutting down and abandoning module Engine (16)
+[2022.05.24-03.24.36:266][445]LogModuleManager: Shutting down and abandoning module CoreUObject (14)
+[2022.05.24-03.24.36:266][445]LogModuleManager: Shutting down and abandoning module NetworkFile (12)
+[2022.05.24-03.24.36:266][445]LogModuleManager: Shutting down and abandoning module CookedIterativeFile (10)
+[2022.05.24-03.24.36:266][445]LogModuleManager: Shutting down and abandoning module StreamingFile (8)
+[2022.05.24-03.24.36:266][445]LogModuleManager: Shutting down and abandoning module SandboxFile (6)
+[2022.05.24-03.24.36:266][445]LogModuleManager: Shutting down and abandoning module PakFile (4)
+[2022.05.24-03.24.36:266][445]LogModuleManager: Shutting down and abandoning module RSA (3)
+[2022.05.24-03.24.36:266][445]LogContentStreaming: Display: There are 1 unreleased StreamingManagers
+[2022.05.24-03.24.36:296][445]LogD3D11RHI: Shutdown
+[2022.05.24-03.24.36:296][445]LogD3D11RHI: CleanupD3DDevice
+[2022.05.24-03.24.36:300][445]LogExit: Exiting.
+[2022.05.24-03.24.36:331][445]Log file closed, 05/23/22 20:24:36
